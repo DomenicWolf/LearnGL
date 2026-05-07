@@ -1,0 +1,3 @@
+/home/domenico/graphicsTest/build/CMakeFiles/Main.dir
+/home/domenico/graphicsTest/build/CMakeFiles/edit_cache.dir
+/home/domenico/graphicsTest/build/CMakeFiles/rebuild_cache.dir
